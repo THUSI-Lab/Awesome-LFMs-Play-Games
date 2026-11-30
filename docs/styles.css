@@ -226,6 +226,16 @@ h2 { font-size: 34px; letter-spacing: -.045em; line-height: 1.16; }
 .citation-code pre { font-size: 10px; line-height: 1.7; white-space: pre-wrap; overflow-wrap: anywhere; margin: 0; }
 #copy-citation { position: absolute; top: 11px; right: 12px; background: transparent; border: 1px solid #bac5b6; font-size: 9px; color: var(--green); padding: 5px 8px; }
 #copy-status { display: block; font-size: 10px; color: var(--green); margin-top: 10px; }
+.related-work { border-top: 1px solid var(--line); }
+.related-work-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; margin-top: 30px; }
+.related-work-card { display: flex; flex-direction: column; gap: 14px; padding: 28px; background: var(--surface); border: 1px solid var(--line); border-radius: 3px; }
+.related-work-card h3 { font-size: 27px; letter-spacing: -.04em; }
+.related-work-card h3 a:hover { color: var(--green); }
+.related-work-card > p:not(.eyebrow) { color: var(--muted); font-size: 14px; }
+.related-work-links { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: auto; padding-top: 4px; color: var(--green); font-size: 12px; font-weight: 600; }
+.related-work-links a { padding-block: 5px; }
+.related-work-links a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.related-work-follow { margin-top: 22px; font-size: 13px; color: var(--muted); }
 .site-footer { border-top: 1px solid var(--line); padding-block: 27px 20px; }
 .site-footer .container { display: flex; justify-content: space-between; align-items: center; gap: 25px; font-size: 10px; color: var(--muted); }
 .site-footer .brand { color: var(--ink); }
@@ -285,6 +295,7 @@ h2 { font-size: 34px; letter-spacing: -.045em; line-height: 1.16; }
   .paper-heading h3 { font-size: 20px; }
   .contribute-section { padding: 24px; align-items: start; flex-direction: column; gap: 20px; }
   .citation { grid-template-columns: 1fr; gap: 25px; padding-block: 40px; }
+  .related-work-grid { grid-template-columns: 1fr; }
   .site-footer .container { flex-wrap: wrap; }
   .site-footer p { display: none; }
 }

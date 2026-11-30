@@ -439,3 +439,21 @@ If this survey supports your research, cite the TMLR publication ([OpenReview](h
   url={https://openreview.net/forum?id=SDkEq8Fzvl}
 }
 ```
+
+## Related Work
+
+Explore our series on generalist game agents, from a survey of the field to scalable training and interactive evaluation.
+
+### GameScaling
+
+**Scaling in Games: Continued Pre-Training for Embodied Agents in Diverse Virtual Worlds** studies how gameplay data, world diversity, and model size shape keyboard-and-mouse game agents, with open models and evaluation code.
+
+[Project Page](https://gamescaling.github.io/) · [GitHub](https://github.com/THUSI-Lab/GameScaling) · [Hugging Face Models](https://huggingface.co/THUSI-Lab/GameScaling) · [Paper](https://arxiv.org/abs/2610.28698)
+
+### GameDojo
+
+**GameDojo: Benchmarking Real-Time Interactive Agents in Video Games** provides 120 boss encounters across 20 games for evaluating interactive agents, learning algorithms, and agent harnesses.
+
+[Project Page](https://gamedojo-benchmark.github.io/) · [GitHub](https://github.com/THUSI-Lab/GameDojo) · [Benchmark & Dataset](https://huggingface.co/datasets/THUSI-Lab/GameDojo) · [Model](https://huggingface.co/THUSI-Lab/GameDojo-4B) · [Paper](https://arxiv.org/abs/2611.30771)
+
+Follow the GitHub repositories for new papers, code, and updates.
