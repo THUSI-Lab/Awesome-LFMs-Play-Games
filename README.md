@@ -450,16 +450,43 @@ Explore our series on generalist game agents, spanning surveys, scalable trainin
 
 [Project Page](https://gamescaling.github.io/) · [GitHub](https://github.com/THUSI-Lab/GameScaling) · [Hugging Face Models](https://huggingface.co/THUSI-Lab/GameScaling) · [Paper](https://arxiv.org/abs/2610.28698)
 
+```bibtex
+@article{zhang-scaling-games,
+  title = {Scaling in Games: Continued Pre-Training for Embodied Agents in Diverse Virtual Worlds},
+  author = {Zhang, Kuan and Chen, Yukun and Yang, Zhihao and Su, Yue and Wu, Xiangnan and Chen, Zirong and Luo, Run and Hou, Jinkun and Tan, Tao and Zheng, Yinhe and Li, Yiming},
+  journal = {arXiv preprint arXiv:2610.28698},
+  year = {2026}
+}
+```
+
 ### GameDojo
 
 **GameDojo: Benchmarking Real-Time Interactive Agents in Video Games** provides 120 boss encounters across 20 games for evaluating interactive agents, learning algorithms, and agent harnesses.
 
 [Project Page](https://gamedojo-benchmark.github.io/) · [GitHub](https://github.com/THUSI-Lab/GameDojo) · [Benchmark & Dataset](https://huggingface.co/datasets/THUSI-Lab/GameDojo) · [Model](https://huggingface.co/THUSI-Lab/GameDojo-4B) · [Paper](https://arxiv.org/abs/2611.30771)
 
+```bibtex
+@article{zhang2026gamedojo,
+  title   = {GameDojo: Benchmarking Real-Time Interactive Agents in Video Games},
+  author  = {Zhang, Kuan and Yang, Zhihao and Chen, Yukun and Yin, Xingyiliang and Ouyang, Mingyu and Su, Yue and Wu, Xiangnan and Li, Jiaming and Chen, Longze and Luo, Run and Chen, Zirong and Wang, Lu and Li, Yiming},
+  journal = {arXiv preprint arXiv:2611.30771},
+  year    = {2026}
+}
+```
+
 ### Gamer
 
 A generalist vision-language-action model for long-horizon, real-time gameplay, combining keyboard-and-mouse control, sparse reasoning, persistent memory, and online reinforcement learning.
 
 [Project Page](https://mihoyo-gamer.github.io/) · [GitHub](https://github.com/RainBowLuoCS/Gamer) · [Paper](https://arxiv.org/abs/2611.18397) · [Hugging Face Paper](https://huggingface.co/papers/2611.18397)
+
+```bibtex
+@article{luo-gamer,
+  title = {Gamer: A Generalist Vision-Language-Action Foundation Model for Long-Horizon Real-Time Game Agent},
+  author = {Luo, Run and Zhang, Kuan and Deng, Qi and Chen, Yukun and Yang, Zhihao and Zhang, Yufei and Hu, Renrong and Zhang, Yi and Ma, Guiyu and Fan, Tianyu and Chen, Longze and Sun, Hao and Li, Jiaming and Yang, Jiaming and Liu, Xiaohao and Tan, Tao and Wang, Minzheng and Jia, Hangtian and Yuan, Shuai and Wang, Lvdi and Liu, Xiao and Ma, Chao and Zou, Yuting and Zheng, Yinhe and Xia, Xiaobo and Jiang, Dawei and Ren, Shaoqing},
+  journal = {arXiv preprint arXiv:2611.18397},
+  year = {2026}
+}
+```
 
 Follow the GitHub repositories for new papers, code, and updates.
