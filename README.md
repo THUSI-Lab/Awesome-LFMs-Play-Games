@@ -442,7 +442,7 @@ If this survey supports your research, cite the TMLR publication ([OpenReview](h
 
 ## Related Work
 
-Explore our series on generalist game agents, from a survey of the field to scalable training and interactive evaluation.
+Explore our series on generalist game agents, spanning surveys, scalable training, long-horizon real-time agents, and interactive evaluation.
 
 ### GameScaling
 
@@ -455,5 +455,11 @@ Explore our series on generalist game agents, from a survey of the field to scal
 **GameDojo: Benchmarking Real-Time Interactive Agents in Video Games** provides 120 boss encounters across 20 games for evaluating interactive agents, learning algorithms, and agent harnesses.
 
 [Project Page](https://gamedojo-benchmark.github.io/) · [GitHub](https://github.com/THUSI-Lab/GameDojo) · [Benchmark & Dataset](https://huggingface.co/datasets/THUSI-Lab/GameDojo) · [Model](https://huggingface.co/THUSI-Lab/GameDojo-4B) · [Paper](https://arxiv.org/abs/2611.30771)
+
+### Gamer
+
+A generalist vision-language-action model for long-horizon, real-time gameplay, combining keyboard-and-mouse control, sparse reasoning, persistent memory, and online reinforcement learning.
+
+[Project Page](https://mihoyo-gamer.github.io/) · [GitHub](https://github.com/RainBowLuoCS/Gamer) · [Paper](https://arxiv.org/abs/2611.18397) · [Hugging Face Paper](https://huggingface.co/papers/2611.18397)
 
 Follow the GitHub repositories for new papers, code, and updates.
