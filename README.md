@@ -435,8 +435,7 @@ If this survey supports your research, cite the TMLR publication ([OpenReview](h
   author={Kuan Zhang and Dongchen Liu and Qiyue Zhao and Tianyu Xin and Yue Su and Haisheng Wang and Han Yin and Hongbo Ma and Peize Li and Tianjun Gu and Xiangnan Wu and Xinran Zhang and Yongxuan Li and Zirong Chen and Yiming Li},
   journal={Transactions on Machine Learning Research},
   issn={2835-8856},
-  year={2026},
-  url={https://openreview.net/forum?id=SDkEq8Fzvl}
+  year={2026}
 }
 ```
 
